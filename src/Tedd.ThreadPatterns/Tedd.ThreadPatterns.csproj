@@ -6,10 +6,11 @@
     <Nullable>enable</Nullable>
 	  <LangVersion>latest</LangVersion>
 	  <Authors>tedd</Authors>
+    <Description>Cancellation-aware background-thread action loops with retry delays and Microsoft.Extensions.Logging integration.</Description>
 	  <Copyright>Tedd Hansen</Copyright>
 	  <RepositoryType>git</RepositoryType>
 	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-	  <PackageLicenseFile>LICENSE</PackageLicenseFile>
+	  <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
 	  <EnableNETAnalyzers>True</EnableNETAnalyzers>
@@ -18,7 +19,7 @@
 	  <RepositoryUrl>https://github.com/tedd/Tedd.ThreadPatterns.git</RepositoryUrl>
 	  <PackageTags>ThreadLoop;ThreadAction</PackageTags>
 	  <PackageReleaseNotes>Namespace fix</PackageReleaseNotes>
-	  <Version>0.0.2</Version>
+	  <Version>0.0.3</Version>
 
   </PropertyGroup>
 	
